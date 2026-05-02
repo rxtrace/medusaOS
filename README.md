@@ -7,6 +7,8 @@ medusaos also features an intelligent anonymity system that ensures a high level
 
 fully open source, it provides a powerful and flexible environment for working across all areas of cybersecurity.
 # prototype of the system
-https://ibb.co/fY1Rn4jf
+<img width="1672" height="941" alt="medusaOS prototype of the system" src="https://github.com/user-attachments/assets/02837410-189d-4919-b8b0-51458b8a42e9" />
+
+
 # release date
 There is no release date yet, but I will do my best to make it as soon as possible and offer the best quality.
